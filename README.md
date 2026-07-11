@@ -5,6 +5,18 @@ An end-to-end **Business Intelligence project** built using **Power BI** and **P
 The dashboard enables business stakeholders to monitor KPIs, identify operational bottlenecks, uncover profit opportunities, and make data-driven decisions through interactive visualizations.
 
 ---
+
+#  Table of Contents
+
+- Overview
+- Tech Stack
+- Dataset
+- Data Preparation
+- Dashboard Pages
+- Key Business Insights
+
+---
+
 # Overview
 
 ## Business Problem
