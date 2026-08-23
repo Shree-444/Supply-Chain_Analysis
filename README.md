@@ -120,7 +120,7 @@ Provides a high-level overview of business performance.
 
 ### Screenshot
 
-![Executive Summary](PowerBI/dashboard_images/01_Executive_Summary.png)
+![Executive Summary](PowerBI/dashboard_images/01_Executive_Summary_.png)
 ---
 
 ## 2️⃣ Logistics Analysis
